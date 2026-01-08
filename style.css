@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    width: 1440px;
+    height: 1024px;
+    border: 2px solid red;
+    background-color: aqua;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 85px 180px;
+    justify-content: space-between;
+    margin: 0 auto;
+    
+}
+.box{
+    width: 240px;
+    height: 240px;
+    background-color: #995DB5;
+    border: 1px solid black;
+    border-radius: 8px;
+    display: flex;
+}
+.boxcha{
+    width: 50px;
+    height: 50px;
+    background-color: #F7941F;
+    border: 1px solid black;
+    border-radius: 8px;    
+}
+.box1{
+    padding: 8px 8px;
+    gap: 8px;
+}
+.box2{
+    flex-direction: column;
+    padding: 8px 8px;
+    gap: 8px;
+}
+.box3{
+    padding: 8px 8px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.box4{
+    padding: 8px ;
+    justify-content: space-between;
+}
+.box5{
+    padding: 8px 8px;
+    gap: 8px;
+}
+.box6{
+    padding: 8px 8px;
+    gap: 8px;
+    justify-content: end;
+}
+.box7{
+    padding: 8px 8px;
+    gap: 8px;
+    justify-content: center;
+}
+.box8{
+    padding: 8px 8px;
+    justify-content: space-between;
+}
+.box9{
+    padding: 8px 8px;
+    gap: 8px;
+}
+.box10{
+    padding: 8px 8px;
+    gap: 8px;
+    align-items: end;
+}
+.box11{
+    padding: 8px 8px;
+    gap: 8px;
+    align-items: center;
+}
+.box12{
+    padding: 8px 8px;
+    justify-content: space-between;
+}
+
